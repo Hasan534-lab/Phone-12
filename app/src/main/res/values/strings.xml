@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">CamPhone</string>
+    <string name="svc_desc">Detects the volume button shortcut (even with the screen off) to start the call. It does not read or collect anything else.</string>
+    <string name="target_desc">Starts the call</string>
+    <string name="target_label">CamPhone - start call</string>
+    <string name="widget_label">Call</string>
+    <string name="widget_desc">Starts the CamPhone call without opening the app</string>
+</resources>
